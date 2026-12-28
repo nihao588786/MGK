@@ -1,6 +1,6 @@
 # MGK
 该代码是MGK的源代码
-# MAK-Attention
+# MGK-Attention
 MLLA-based Attention with Grouped Normalization and KAN Q/K Projection
 
 ## Introduction
